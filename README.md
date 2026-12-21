@@ -9,6 +9,8 @@ Co-founder of [FG2G Studio](https://fg2g.studio) — building low-level audio & 
 [![FG2G Studio](https://img.shields.io/badge/FG2G%20Studio-fg2g.studio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://fg2g.studio)
 [![Velocity Drive](https://img.shields.io/badge/Velocity%20Drive-Live-D71921?style=flat-square)](https://velocitydrive.fg2g.studio)
 [![Astro Tanks](https://img.shields.io/badge/Astro%20Tanks-Live-1F2937?style=flat-square)](https://astrotank.fg2g.studio)
+[![Beware The Unknown](https://img.shields.io/badge/Beware%20The%20Unknown-Live-374151?style=flat-square)](https://bewaretheunknown.fg2g.studio)
+[![Shape Shifters](https://img.shields.io/badge/Shape%20Shifters-Live-4B5563?style=flat-square)](https://shapeshifters.fg2g.studio)
 [![GitHub](https://img.shields.io/badge/GitHub-rosh--sra-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rosh-sra)
 
 </div>
@@ -33,6 +35,8 @@ Co-founder of [FG2G Studio](https://fg2g.studio) — building low-level audio & 
 | **FG2G Studio** | Official studio portal showcasing the team and game lineup (*Velocity Drive*, *Astro Tanks*, *Beware The Unknown*, *Shape Shifters*). | [fg2g.studio](https://fg2g.studio) |
 | **Velocity Drive** | Official web presence and build distribution for the action title *Velocity Drive*. | [velocitydrive.fg2g.studio](https://velocitydrive.fg2g.studio) · [Builds](https://github.com/rosh-sra/velocitydriveBUILDS) |
 | **Astro Tanks** | Official website and release hub for the zero-gravity tactical tank game *Astro Tanks*. | [astrotank.fg2g.studio](https://astrotank.fg2g.studio) · [Builds](https://github.com/rosh-sra/ASTRO-TANK-BUILDS) |
+| **Beware The Unknown** | Official website for the five-day survival horror game *Beware The Unknown*. | [bewaretheunknown.fg2g.studio](https://bewaretheunknown.fg2g.studio) |
+| **Shape Shifters** | Official website for *Shape Shifters*. | [shapeshifters.fg2g.studio](https://shapeshifters.fg2g.studio) |
 
 ---
 
