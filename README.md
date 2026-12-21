@@ -35,8 +35,8 @@ Co-founder of [FG2G Studio](https://fg2g.studio) — building low-level audio & 
 | **FG2G Studio** | Official studio portal showcasing the team and game lineup (*Velocity Drive*, *Astro Tanks*, *Beware The Unknown*, *Shape Shifters*). | [fg2g.studio](https://fg2g.studio) |
 | **Velocity Drive** | Official web presence and build distribution for the action title *Velocity Drive*. | [velocitydrive.fg2g.studio](https://velocitydrive.fg2g.studio) · [Builds](https://github.com/rosh-sra/velocitydriveBUILDS) |
 | **Astro Tanks** | Official website and release hub for the zero-gravity tactical tank game *Astro Tanks*. | [astrotank.fg2g.studio](https://astrotank.fg2g.studio) · [Builds](https://github.com/rosh-sra/ASTRO-TANK-BUILDS) |
-| **Beware The Unknown** | Official website for the five-day survival horror game *Beware The Unknown*. | [bewaretheunknown.fg2g.studio](https://bewaretheunknown.fg2g.studio) |
-| **Shape Shifters** | Official website for *Shape Shifters*. | [shapeshifters.fg2g.studio](https://shapeshifters.fg2g.studio) |
+| **Beware The Unknown** | Official website for the survival horror game *Beware The Unknown*. | [bewaretheunknown.fg2g.studio](https://bewaretheunknown.fg2g.studio) |
+| **Shape Shifters** | Official website for the single-player or 3-player local co-op 2D platformer *Shape Shifters*. | [shapeshifters.fg2g.studio](https://shapeshifters.fg2g.studio) |
 
 ---
 
