@@ -6,6 +6,7 @@
 
 Co-founder of [FG2G Studio](https://fg2g.studio) — building low-level audio & hardware systems and modern web experiences.
 
+[![Curve](https://img.shields.io/badge/Curve-Android%20DSP-D71921?style=flat-square&logo=android&logoColor=white)](https://github.com/rosh-sra/Curve)
 [![FG2G Studio](https://img.shields.io/badge/FG2G%20Studio-fg2g.studio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://fg2g.studio)
 [![Velocity Drive](https://img.shields.io/badge/Velocity%20Drive-Live-D71921?style=flat-square)](https://velocitydrive.fg2g.studio)
 [![Astro Tanks](https://img.shields.io/badge/Astro%20Tanks-Live-1F2937?style=flat-square)](https://astrotank.fg2g.studio)
@@ -23,7 +24,7 @@ Co-founder of [FG2G Studio](https://fg2g.studio) — building low-level audio & 
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| **Curve** *(Private)* | Hi-res USB DAC & system-wide DSP/EQ studio for Android with an interactive EQ curve, custom Liquid Glass navigation, and an `ESP32` hardware audio probe. | `Kotlin` `Jetpack Compose` `C++20 / NDK` `ESP32` |
+| [**Curve**](https://github.com/rosh-sra/Curve) | Hi-res USB DAC & system-wide DSP/EQ studio for Android with an interactive EQ curve, Liquid Glass navigation, and Personalized Audio. [Latest APK](https://github.com/rosh-sra/Curve/releases/latest) | `Kotlin` `Jetpack Compose` `C++20 / NDK` |
 | **SPAGWC** *(Private)* | Multi-node embedded system combining dual `ESP32` firmware nodes (`driver_esp32`, `gateway_esp32`) with a Raspberry Pi vision pipeline (`pi_vision`). | `C` `ESP32` `Raspberry Pi` |
 
 #### Web — [FG2G Studio](https://fg2g.studio)
